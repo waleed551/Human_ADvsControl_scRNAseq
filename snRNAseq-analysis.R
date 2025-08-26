@@ -223,9 +223,6 @@ ggsave("Figures2/pink_high_low_only_clear.tif", p, width = 5.8, height = 4, dpi 
 print(p)
 ###############################################################
 # Set filter for alkabh3 high and pink1 High
-# Identify cells with:
-# - High ALKBH3 & Low PINK1 (expected to be enriched in AD)
-# - Low ALKBH3 & High PINK1 (expected to be enriched in Control)
 ###############################################################
 #Define thresholds for high/low expression
 # Rebuild exp_data with gene columns
@@ -307,3 +304,4 @@ v_alk_pink<-ggviolin(expr_long, x = "group", y = "Expression", fill = "group", f
 ggsave("Figures2/Violin_ALK_PINK1.tif", plot = v_alk_pink, width = 5, height = 4, dpi = 600)
 
 v_alk_pink
+
